@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECOGUARD AI | Environmental Intelligence</title>
+    <link rel="stylesheet" href="public/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <span class="globe">🌍</span>
+            <div>
+                <h1>ECOGUARD AI</h1>
+                <small>ENVIRONMENTAL INTELLIGENCE SYSTEM</small>
+            </div>
+        </div>
+        <div class="online"><span class="dot"></span> SYSTEM ONLINE</div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <div>
+                <p class="eyebrow">PLANET PROTECTION INITIATIVE</p>
+                <h2>Environmental Command Center</h2>
+                <p class="muted">Monitor our planet. Understand pollution. Protect our future.</p>
+            </div>
+            <div id="date" class="muted"></div>
+        </section>
+
+        <section class="metrics">
+            <article class="metric">
+                <div class="metric-icon">🌫️</div>
+                <p>Air Quality Index</p>
+                <h2 id="aqi">--</h2>
+                <small id="aqiStatus">Waiting for simulation</small>
+            </article>
+            <article class="metric">
+                <div class="metric-icon">🌡️</div>
+                <p>Temperature</p>
+                <h2 id="temperature">--°C</h2>
+                <small>Simulated reading</small>
+            </article>
+            <article class="metric">
+                <div class="metric-icon">💧</div>
+                <p>Water pH</p>
+                <h2 id="ph">--</h2>
+                <small>Simulated reading</small>
+            </article>
+            <article class="metric">
+                <div class="metric-icon">⚡</div>
+                <p>Active Alerts</p>
+                <h2 id="alertCount">0</h2>
+                <small>Environmental warnings</small>
+            </article>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <p class="eyebrow">INTELLIGENCE MODULES</p>
+                <h2>Environmental Monitoring</h2>
+            </div>
+            <span class="mode">SIMULATION MODE</span>
+        </section>
+
+        <section class="modules">
+            <article class="module"><span>🌫️</span><h3>Air Pollution</h3><p>Monitor simulated air quality readings.</p></article>
+            <article class="module"><span>🌡️</span><h3>Temperature</h3><p>Track environmental temperature.</p></article>
+            <article class="module"><span>💧</span><h3>Water Quality</h3><p>Track simulated water pH values.</p></article>
+            <article class="module"><span>🌳</span><h3>Smart Dashboard</h3><p>View environmental information in one place.</p></article>
+            <article class="module"><span>🤖</span><h3>AI Analysis</h3><p>Generate a simple report from demo readings.</p></article>
+            <article class="module"><span>🚨</span><h3>Automatic Alerts</h3><p>Display warnings when demo thresholds are crossed.</p></article>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <p class="eyebrow">PHASE 2 FEATURE</p>
+                <h2>Live Environmental Charts</h2>
+                <p class="muted">Watch how simulated readings change over time.</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="chart-toolbar">
+                <div>
+                    <h3 id="chartTitle">Air Quality History</h3>
+                    <p class="muted" id="chartSubtitle">Air Quality Index (AQI)</p>
+                </div>
+                <select id="chartSelect" aria-label="Choose chart">
+                    <option value="aqi">Air Quality</option>
+                    <option value="temperature">Temperature</option>
+                    <option value="ph">Water pH</option>
+                </select>
+            </div>
+            <div class="chart-wrap">
+                <canvas id="historyChart"></canvas>
+            </div>
+            <p class="chart-note">The chart displays the latest 20 simulated readings.</p>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <p class="eyebrow">DATA RECORDS</p>
+                <h2>Environmental History</h2>
+                <p class="muted">Recent readings recorded during this browser session.</p>
+            </div>
+            <button class="secondary-btn" id="clearHistory">Clear History</button>
+        </section>
+
+        <section class="panel table-panel">
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Air Quality</th>
+                            <th>Temperature</th>
+                            <th>Water pH</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyBody">
+                        <tr><td colspan="5" class="empty">No readings yet. Start the simulation.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <p class="eyebrow">CONTROL CENTER</p>
+                <h2>Simulation Controls</h2>
+            </div>
+        </section>
+
+        <section class="panel controls">
+            <button id="startBtn" class="primary-btn">▶ START SIMULATION</button>
+            <button id="stopBtn" class="secondary-btn">■ STOP SIMULATION</button>
+            <button id="analyzeBtn" class="secondary-btn">🤖 ANALYZE DATA</button>
+        </section>
+
+        <section class="panel report-panel">
+            <h3>AI Environmental Report</h3>
+            <p id="report">Start the simulation and select ANALYZE DATA to generate a report from the demo readings.</p>
+        </section>
+
+        <section class="panel alerts-panel">
+            <h3>🚨 Alert Center</h3>
+            <ul id="alertsList">
+                <li class="empty">No alerts yet.</li>
+            </ul>
+        </section>
+
+        <p class="disclaimer">
+            DEMO PROJECT: All readings are randomly simulated in your browser.
+            They are not real environmental measurements, and the report is rule-based,
+            not generated by a real AI model. Water pH alone cannot determine whether
+            water is safe to drink.
+        </p>
+    </main>
+
+    <script src="public/app.js"></script>
+</body>
+</html>
